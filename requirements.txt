@@ -4,3 +4,4 @@ ollama
 pypdf
 sentence-transformers
 scikit-learn
+google-genai
